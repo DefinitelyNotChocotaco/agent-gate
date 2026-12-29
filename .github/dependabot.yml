@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # go.mod has no requires, so there is no gomod ecosystem to watch yet.
+  # Add one here when the first dependency lands.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions-minor-patch:
+        update-types: [minor, patch]

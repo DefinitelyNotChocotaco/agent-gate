@@ -1,0 +1,7 @@
+bin/
+
+# Build and test outputs.
+/agent-gate
+/calibrate
+*.test
+*.out
