@@ -53,3 +53,7 @@ Tests run offline and need no key.
 
 - [Design](docs/design.md)
 - [Calibration](docs/calibration.md): the measurements behind each threshold
+
+## License
+
+[MIT](LICENSE)
